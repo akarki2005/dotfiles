@@ -1,0 +1,16 @@
+# Ghostty config
+
+# --- Look ---
+theme = light:Ayu Light,dark:Ayu Mirage
+font-size = 14
+
+# --- Window ---
+macos-titlebar-style = tabs
+background-opacity = 0.92
+background-blur = true
+window-padding-x = 12
+window-padding-y = 10
+
+# --- Behaviour ---
+copy-on-select = clipboard
+macos-option-as-alt = true
