@@ -47,3 +47,4 @@ vscode "ms-python.python"
 # Node
 brew "node"
 npm "@anthropic-ai/claude-code"
+npm "local-mcp"
