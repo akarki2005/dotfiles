@@ -1,5 +1,1 @@
-[gcloud]
-disabled = true
-
-[python]
-disabled = true
+format = "$directory$git_branch$git_status$character"
