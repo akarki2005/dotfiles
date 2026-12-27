@@ -6,6 +6,7 @@ brew "ripgrep"
 brew "jq"
 brew "tldr"
 brew "poppler"
+brew "stow"
 
 # Shell
 brew "starship"
